@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:29:31.844600+00:00",
+ "updated": "2026-11-28T23:13:19.239278+00:00",
  "deals": [],
  "business": [],
  "good": [
@@ -98,7 +98,7 @@
    "bonus": 0.0,
    "discount": 0.555,
    "bench": 557,
-   "found_at": "2026-11-28T22:29:31.844600+00:00"
+   "found_at": "2026-11-28T23:13:19.239278+00:00"
   },
   {
    "key": "fd52d576be8d17f6",
@@ -207,8 +207,8 @@
    "country": "BO",
    "region": "amerique-latine",
    "km": 8918,
-   "price": 452,
-   "flight_price": 452,
+   "price": 448,
+   "flight_price": 448,
    "transfers": 1,
    "airline": "Avianca",
    "airline_code": "AV",
@@ -252,7 +252,7 @@
     "visa_note": "",
     "peak_days": 0
    },
-   "total": 1295,
+   "total": 1291,
    "cap": 1900,
    "stopover": null,
    "hours": 13.6,
@@ -260,9 +260,9 @@
    "links": {
     "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20MAD%20to%20VVI%20on%202027-04-12%20through%202027-04-25",
     "airline": "https://www.avianca.com",
-    "offer": "https://www.aviasales.com/search/MAD1204SRZ25041?t=AV18075279001807583400001285MADBOGVVI18086241001808698800000885VVIBOGMAD_39e4272ebae6e2fabd98845e9e381293_40665&search_date=28112026&expected_price_uuid=01a22036-d7f5-8031-64d3-07f53a110d75&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1m3DjS_Ylr3_vzID9kihvQ&expected_price_source=share&expected_price_currency=eur&expected_price=452"
+    "offer": "https://www.aviasales.com/search/MAD1204SRZ25041?t=AV18075279001807583400001285MADBOGVVI18086241001808698800000885VVIBOGMAD_39e4272ebae6e2fabd98845e9e381293_40081&search_date=28112026&expected_price_uuid=01a2243f-3e20-8030-6b77-f5615012e3ca&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1m3DjS_Ylr3_vzID9kihvQ&expected_price_source=share&expected_price_currency=eur&expected_price=448"
    },
-   "score": 7.1,
+   "score": 7.2,
    "detail": {
     "Prix": [
      2.1,
@@ -290,9 +290,9 @@
     ]
    },
    "bonus": 0.0,
-   "discount": 0.477,
+   "discount": 0.481,
    "bench": 863,
-   "found_at": "2026-11-28T22:29:31.844600+00:00"
+   "found_at": "2026-11-28T23:13:19.239278+00:00"
   },
   {
    "key": "8d15e9550c49efc6",
@@ -389,7 +389,7 @@
    "bonus": 0.0,
    "discount": 0.497,
    "bench": 557,
-   "found_at": "2026-11-28T22:29:31.844600+00:00"
+   "found_at": "2026-11-28T23:13:19.239278+00:00"
   }
  ]
 }

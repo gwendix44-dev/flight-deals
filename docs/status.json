@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-11-28T22:29:31.844600+00:00",
- "last_scan": "2026-11-28T22:29:31.844600+00:00",
- "offers": 3010,
+ "updated": "2026-11-28T23:13:19.239278+00:00",
+ "last_scan": "2026-11-28T23:13:19.239278+00:00",
+ "offers": 3005,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "demain 12:00",
+ "next_slot": "aujourd'hui 12:00",
  "last_slot": {
   "id": "2026-11-28@19:00",
   "label": "Publication de 19h",
@@ -25,21 +25,21 @@
  },
  "best_missed": [
   "7.6/11 FRA→ALA 248€ avec bagages (séjour ~668€) : Prix 2.7/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
-  "7.2/11 FRA→ALA 280€ avec bagages (séjour ~598€) : Prix 2.2/3 · Budget 1.7/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-  "7.1/11 MAD→VVI 452€ avec bagages (séjour ~723€) : Prix 2.1/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1"
+  "7.2/11 MAD→VVI 448€ avec bagages (séjour ~723€) : Prix 2.1/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
+  "7.2/11 FRA→ALA 280€ avec bagages (séjour ~598€) : Prix 2.2/3 · Budget 1.7/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   801
+   790
   ],
   [
    "séjour trop court pour la distance",
-   769
+   760
   ],
   [
    "départ dans moins de 10 jours",
-   380
+   400
   ],
   [
    "séjour au-delà de 3 semaines",
@@ -47,11 +47,11 @@
   ],
   [
    "trop d'escales",
-   230
+   229
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   202
+   203
   ],
   [
    "destination refusée",

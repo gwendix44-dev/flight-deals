@@ -65,5 +65,6 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan"
+ "source": "scan",
+ "last_combos": "2026-12-01T17:00:24.076473+00:00"
 }

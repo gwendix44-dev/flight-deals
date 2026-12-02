@@ -1,7 +1,7 @@
 {
  "ok": true,
- "updated": "2026-12-02T14:16:15.349835+00:00",
- "last_scan": "2026-12-02T14:16:15.349835+00:00",
+ "updated": "2026-12-02T16:37:05.689212+00:00",
+ "last_scan": "2026-12-02T16:37:05.689212+00:00",
  "offers": 3058,
  "candidates": 0,
  "verified": 0,
@@ -25,13 +25,13 @@
  },
  "best_missed": [
   "6.6/11 ORY→ALA 366€ avec bagages (séjour ~598€) : Prix 1.4/3 · Budget 1.8/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-  "6.6/11 MAD→VVI 490€ avec bagages (séjour ~723€) : Prix 1.7/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
+  "6.6/11 MAD→VVI 491€ avec bagages (séjour ~723€) : Prix 1.7/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
   "5.9/11 CDG→JKT 587€ avec bagages (séjour ~969€) : Prix 1.9/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   830
+   833
   ],
   [
    "séjour trop court pour la distance",
@@ -39,11 +39,11 @@
   ],
   [
    "séjour au-delà de 3 semaines",
-   373
+   366
   ],
   [
    "départ dans moins de 10 jours",
-   265
+   267
   ],
   [
    "trop d'escales",
@@ -55,7 +55,7 @@
   ],
   [
    "départ au-delà de 6 mois",
-   100
+   101
   ],
   [
    "destination refusée",
@@ -65,6 +65,5 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-02T14:19:45.411235+00:00"
+ "source": "scan"
 }

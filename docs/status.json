@@ -1,26 +1,26 @@
 {
  "ok": true,
- "updated": "2026-12-03T17:06:40.866944+00:00",
- "last_scan": "2026-12-03T17:06:40.866944+00:00",
- "offers": 3090,
+ "updated": "2026-12-03T19:05:24.191722+00:00",
+ "last_scan": "2026-12-03T19:05:24.191722+00:00",
+ "offers": 3099,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 19:00",
+ "next_slot": "demain 12:00",
  "last_slot": {
-  "id": "2026-12-03@12:00",
-  "label": "Publication de 12h",
-  "at": "2026-12-03T12:43:12.321001+00:00",
+  "id": "2026-12-03@19:00",
+  "label": "Publication de 19h",
+  "at": "2026-12-03T19:05:24.191722+00:00",
   "standard": 0,
   "business": 0,
   "bons_plans": 0,
   "waiting_after": 0,
   "best_missed": [
    "5.9/11 CDG→JKT 587€ avec bagages (séjour ~969€) : Prix 1.9/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1",
-   "5.8/11 ORY→MCT 354€ avec bagages (séjour ~876€) : Prix 1.6/3 · Budget 0.9/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
-   "5.8/11 FCO→ALA 344€ avec bagages (séjour ~668€) : Prix 1.4/3 · Budget 1.2/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.0/1"
+   "5.8/11 FCO→ALA 344€ avec bagages (séjour ~668€) : Prix 1.4/3 · Budget 1.2/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.0/1",
+   "5.7/11 CDG→TAS 416€ avec bagages (séjour ~472€) : Prix 0.4/3 · Budget 2.0/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
   ]
  },
  "best_missed": [
@@ -31,23 +31,23 @@
  "rejections": [
   [
    "budget total dépassé",
-   856
+   861
   ],
   [
    "séjour trop court pour la distance",
-   748
+   747
   ],
   [
    "séjour au-delà de 3 semaines",
-   375
+   371
   ],
   [
    "départ dans moins de 10 jours",
-   262
+   265
   ],
   [
    "trop d'escales",
-   255
+   257
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
@@ -55,7 +55,7 @@
   ],
   [
    "départ au-delà de 6 mois",
-   99
+   100
   ],
   [
    "destination refusée",
@@ -65,6 +65,5 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-03T17:10:43.873297+00:00"
+ "source": "scan"
 }

@@ -1,7 +1,7 @@
 {
  "ok": true,
- "updated": "2026-12-05T02:48:57.992825+00:00",
- "last_scan": "2026-12-05T02:48:57.992825+00:00",
+ "updated": "2026-12-05T03:48:38.784266+00:00",
+ "last_scan": "2026-12-05T03:48:38.784266+00:00",
  "offers": 3145,
  "candidates": 0,
  "verified": 0,
@@ -24,18 +24,18 @@
   ]
  },
  "best_missed": [
+  "6.4/11 DUB→SGN 547€ avec bagages (séjour ~1010€) : Prix 2.7/3 · Budget 0.6/2 · Destination 0.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
   "5.9/11 CDG→JKT 587€ avec bagages (séjour ~969€) : Prix 1.9/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1",
-  "5.8/11 FCO→ALA 344€ avec bagages (séjour ~668€) : Prix 1.4/3 · Budget 1.2/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.0/1",
-  "5.7/11 CDG→TAS 416€ avec bagages (séjour ~472€) : Prix 0.4/3 · Budget 2.0/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+  "5.8/11 FCO→ALA 344€ avec bagages (séjour ~668€) : Prix 1.4/3 · Budget 1.2/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.0/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   884
+   886
   ],
   [
    "séjour trop court pour la distance",
-   761
+   758
   ],
   [
    "séjour au-delà de 3 semaines",
@@ -47,11 +47,11 @@
   ],
   [
    "trop d'escales",
-   262
+   261
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   219
+   217
   ],
   [
    "départ au-delà de 6 mois",

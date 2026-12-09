@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-08T22:30:06.737257+00:00",
- "last_scan": "2026-12-08T22:30:06.737257+00:00",
- "offers": 3297,
+ "updated": "2026-12-09T06:58:44.477143+00:00",
+ "last_scan": "2026-12-09T06:58:44.477143+00:00",
+ "offers": 3301,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "demain 12:00",
+ "next_slot": "aujourd'hui 12:00",
  "last_slot": {
   "id": "2026-12-08@12:00",
   "label": "Publication de 12h",
@@ -24,47 +24,46 @@
   ]
  },
  "best_missed": [
+  "7.1/11 DUB→SGN 508€ avec bagages (séjour ~1010€) : Prix 3.0/3 · Budget 0.7/2 · Destination 0.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
   "7.0/11 FRA→UIO 796€ avec bagages (séjour ~767€) : Prix 2.5/3 · Budget 0.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.0/1",
-  "6.6/11 DUB→SGN 528€ avec bagages (séjour ~1010€) : Prix 2.8/3 · Budget 0.7/2 · Destination 0.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
   "6.1/11 MAD→BLR 537€ avec bagages (séjour ~1126€) : Prix 2.5/3 · Budget 0.3/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 0.6/1 · Économie globale 0.0/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   1011
+   997
   ],
   [
    "séjour trop court pour la distance",
-   834
+   846
   ],
   [
    "séjour au-delà de 3 semaines",
-   395
+   388
   ],
   [
    "trop d'escales",
-   251
+   256
   ],
   [
    "départ dans moins de 10 jours",
-   242
+   252
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   210
+   211
   ],
   [
    "départ au-delà de 6 mois",
-   63
+   58
   ],
   [
    "destination refusée",
-   26
+   24
   ]
  ],
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-09T05:40:32.407329+00:00"
+ "source": "scan"
 }

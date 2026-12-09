@@ -111,7 +111,104 @@
    "bonus": 1.0,
    "discount": 0.53,
    "bench": 934,
-   "found_at": "2026-12-08T22:30:06.737257+00:00"
+   "found_at": "2026-12-09T06:58:44.477143+00:00"
+  },
+  {
+   "key": "b5560d21771966cc",
+   "kind": "standard",
+   "origin": "DUB",
+   "origin_city": "Dublin",
+   "dest": "SGN",
+   "dest_city": "Hô-Chi-Minh-Ville",
+   "country": "VN",
+   "region": "asie",
+   "km": 10500,
+   "price": 508,
+   "flight_price": 508,
+   "transfers": 1,
+   "airline": "China Eastern",
+   "airline_code": "MU",
+   "depart": "2027-02-17",
+   "return": "2027-03-07",
+   "stay_days": 18,
+   "dates_unconfirmed": false,
+   "source": "travelpayouts",
+   "title": "",
+   "flagged_error": false,
+   "baggage": {
+    "status": "included",
+    "surcharge": 0.0,
+    "airline": "China Eastern",
+    "site": "https://www.ceair.com",
+    "warning": ""
+   },
+   "aircraft": {
+    "status": "unverified",
+    "note": "Avec escale : type d'avion des tronçons à vérifier (gros-porteur obligatoire au-delà de 5 h)."
+   },
+   "positioning": 115,
+   "stay": {
+    "days": 18,
+    "per_day": 56.1,
+    "total": 1010,
+    "lines": {
+     "Hébergement (chambre privée, 18 €/nuit)": 317,
+     "Repas": 162,
+     "Transports locaux": 90,
+     "Activités": 108,
+     "Mini-trip : train/bus A/R vers une autre ville (2 × 3 j)": 80,
+     "Visa / autorisation": 0,
+     "Assurance": 40,
+     "Transferts + SIM": 45,
+     "Marge": 168
+    },
+    "lodging_type": "chambre privée",
+    "lodging_night": 18,
+    "mini_trips": 2,
+    "visa_note": "",
+    "peak_days": 0
+   },
+   "total": 1633,
+   "cap": 1900,
+   "stopover": null,
+   "hours": 15.6,
+   "flight_number": "MU 232",
+   "links": {
+    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20DUB%20to%20SGN%20on%202027-02-17%20through%202027-03-07",
+    "airline": "https://www.ceair.com",
+    "offer": "https://www.aviasales.com/search/DUB1702SGN07031?t=MU18028548001803007800002130DUBPVGSGN18043938001804486500001965SGNPVGDUB_01f7237af04c43aad77ff59c8a42d40c_45638&search_date=09122026&expected_price_uuid=01a25913-b427-8031-2f80-3a488918006d&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=f94zxLM2_kbty9iZvb7apA&expected_price_source=share&expected_price_currency=eur&expected_price=508"
+   },
+   "score": 7.1,
+   "detail": {
+    "Prix": [
+     3.0,
+     3
+    ],
+    "Budget": [
+     0.7,
+     2
+    ],
+    "Destination": [
+     0.5,
+     1.5
+    ],
+    "Vol": [
+     0.7,
+     1.5
+    ],
+    "Durée": [
+     1.0,
+     1
+    ],
+    "Économie globale": [
+     0.2,
+     1
+    ]
+   },
+   "bonus": 1.0,
+   "discount": 0.594,
+   "bench": 990,
+   "found_at": "2026-12-09T06:58:44.477143+00:00"
   }
  ],
  "instant_log": [],

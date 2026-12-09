@@ -123,8 +123,8 @@
    "country": "VN",
    "region": "asie",
    "km": 10500,
-   "price": 508,
-   "flight_price": 508,
+   "price": 507,
+   "flight_price": 507,
    "transfers": 1,
    "airline": "China Eastern",
    "airline_code": "MU",
@@ -168,7 +168,7 @@
     "visa_note": "",
     "peak_days": 0
    },
-   "total": 1633,
+   "total": 1632,
    "cap": 1900,
    "stopover": null,
    "hours": 15.6,
@@ -176,7 +176,7 @@
    "links": {
     "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20DUB%20to%20SGN%20on%202027-02-17%20through%202027-03-07",
     "airline": "https://www.ceair.com",
-    "offer": "https://www.aviasales.com/search/DUB1702SGN07031?t=MU18028548001803007800002130DUBPVGSGN18043938001804486500001965SGNPVGDUB_01f7237af04c43aad77ff59c8a42d40c_45638&search_date=09122026&expected_price_uuid=01a25913-b427-8031-2f80-3a488918006d&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=f94zxLM2_kbty9iZvb7apA&expected_price_source=share&expected_price_currency=eur&expected_price=508"
+    "offer": "https://www.aviasales.com/search/DUB1702SGN07031?t=MU18028548001803007800002130DUBPVGSGN18043938001804486500001965SGNPVGDUB_01f7237af04c43aad77ff59c8a42d40c_45638&search_date=09122026&expected_price_uuid=01a25913-b427-8031-2f80-3a488918006d&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=f94zxLM2_kbty9iZvb7apA&expected_price_source=share&expected_price_currency=eur&expected_price=507"
    },
    "score": 7.1,
    "detail": {
@@ -206,9 +206,9 @@
     ]
    },
    "bonus": 1.0,
-   "discount": 0.594,
+   "discount": 0.595,
    "bench": 990,
-   "found_at": "2026-12-09T06:58:44.477143+00:00"
+   "found_at": "2026-12-09T22:02:26.548709+00:00"
   }
  ],
  "instant_log": [],

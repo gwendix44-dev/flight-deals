@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-09T22:02:26.548709+00:00",
- "last_scan": "2026-12-09T22:02:26.548709+00:00",
- "offers": 3321,
+ "updated": "2026-12-10T10:21:01.585916+00:00",
+ "last_scan": "2026-12-10T10:21:01.585916+00:00",
+ "offers": 3337,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "demain 12:00",
+ "next_slot": "aujourd'hui 12:00",
  "last_slot": {
   "id": "2026-12-08@12:00",
   "label": "Publication de 12h",
@@ -25,37 +25,37 @@
  },
  "best_missed": [
   "7.1/11 DUB→SGN 507€ avec bagages (séjour ~1010€) : Prix 3.0/3 · Budget 0.7/2 · Destination 0.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
-  "6.0/11 CDG→ALA 370€ avec bagages (séjour ~668€) : Prix 1.3/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
-  "6.0/11 CDG→JKT 582€ avec bagages (séjour ~969€) : Prix 1.9/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1"
+  "6.3/11 ORY→MCT 330€ avec bagages (séjour ~876€) : Prix 1.9/3 · Budget 1.0/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
+  "6.0/11 CDG→ALA 370€ avec bagages (séjour ~668€) : Prix 1.3/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.2/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   1007
+   1002
   ],
   [
    "séjour trop court pour la distance",
-   875
+   882
   ],
   [
    "séjour au-delà de 3 semaines",
-   371
+   370
   ],
   [
    "trop d'escales",
-   269
+   274
   ],
   [
    "départ dans moins de 10 jours",
-   238
+   245
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   211
+   210
   ],
   [
    "départ au-delà de 6 mois",
-   62
+   60
   ],
   [
    "destination refusée",
@@ -65,6 +65,5 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-10T09:32:40.694486+00:00"
+ "source": "scan"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:40:10.143653+00:00",
+ "updated": "2026-12-11T20:05:12.038334+00:00",
  "deals": [],
  "business": [],
  "good": [
@@ -68,10 +68,10 @@
     "airline": "https://www.ceair.com",
     "offer": "https://www.aviasales.com/search/DUB1702SGN07031?t=MU18028548001803007800002130DUBPVGSGN18043938001804486500001965SGNPVGDUB_01f7237af04c43aad77ff59c8a42d40c_45638&search_date=09122026&expected_price_uuid=01a25913-b427-8031-2f80-3a488918006d&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=f94zxLM2_kbty9iZvb7apA&expected_price_source=share&expected_price_currency=eur&expected_price=507"
    },
-   "score": 7.1,
+   "score": 7.0,
    "detail": {
     "Prix": [
-     3.0,
+     2.8,
      3
     ],
     "Budget": [
@@ -96,9 +96,9 @@
     ]
    },
    "bonus": 1.0,
-   "discount": 0.595,
+   "discount": 0.576,
    "bench": 990,
-   "found_at": "2026-12-11T03:40:10.143653+00:00"
+   "found_at": "2026-12-11T20:05:12.038334+00:00"
   }
  ]
 }

@@ -17,103 +17,6 @@
  "published": [],
  "good": [
   {
-   "key": "75df3f5bf5a8ef66",
-   "kind": "standard",
-   "origin": "FRA",
-   "origin_city": "Francfort",
-   "dest": "UIO",
-   "dest_city": "Quito",
-   "country": "EC",
-   "region": "amerique-latine",
-   "km": 9799,
-   "price": 796,
-   "flight_price": 796,
-   "transfers": 2,
-   "airline": "Air Canada",
-   "airline_code": "AC",
-   "depart": "2027-01-30",
-   "return": "2027-02-11",
-   "stay_days": 12,
-   "dates_unconfirmed": false,
-   "source": "travelpayouts",
-   "title": "",
-   "flagged_error": false,
-   "baggage": {
-    "status": "likely",
-    "surcharge": 0.0,
-    "airline": "Air Canada",
-    "site": "https://www.aircanada.com",
-    "warning": "Confirme que le bagage cabine est inclus dans le tarif Air Canada avant de payer."
-   },
-   "aircraft": {
-    "status": "unverified",
-    "note": "Avec escale : type d'avion des tronçons à vérifier (gros-porteur obligatoire au-delà de 5 h)."
-   },
-   "positioning": 115,
-   "stay": {
-    "days": 12,
-    "per_day": 63.9,
-    "total": 767,
-    "lines": {
-     "Hébergement (chambre privée, 22 €/nuit)": 264,
-     "Repas": 108,
-     "Transports locaux": 60,
-     "Activités": 96,
-     "Mini-trip : train/bus A/R vers une autre ville (1 × 3 j)": 40,
-     "Visa / autorisation": 0,
-     "Assurance": 26,
-     "Transferts + SIM": 45,
-     "Marge": 128
-    },
-    "lodging_type": "chambre privée",
-    "lodging_night": 22,
-    "mini_trips": 1,
-    "visa_note": "",
-    "peak_days": 0
-   },
-   "total": 1678,
-   "cap": 1900,
-   "stopover": null,
-   "hours": 16.7,
-   "flight_number": "AC 843",
-   "links": {
-    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20FRA%20to%20UIO%20on%202027-01-30%20through%202027-02-11",
-    "airline": "https://www.aircanada.com",
-    "offer": "https://www.aviasales.com/search/FRA3001UIO11021?t=AC18013290001801443900002275FRAYYZYULUIO18023382001802417100000955UIOYULFRA_429841ced21c0957e3220635fc89ad33_71453&search_date=06122026&expected_price_uuid=01a24db1-b617-8030-a25f-7c6860666469&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3r4s4ajppC_Zy3WTblM5Lw&expected_price_source=share&expected_price_currency=eur&expected_price=796"
-   },
-   "score": 7.0,
-   "detail": {
-    "Prix": [
-     2.5,
-     3
-    ],
-    "Budget": [
-     0.6,
-     2
-    ],
-    "Destination": [
-     1.5,
-     1.5
-    ],
-    "Vol": [
-     0.4,
-     1.5
-    ],
-    "Durée": [
-     1.0,
-     1
-    ],
-    "Économie globale": [
-     0.0,
-     1
-    ]
-   },
-   "bonus": 1.0,
-   "discount": 0.53,
-   "bench": 934,
-   "found_at": "2026-12-09T06:58:44.477143+00:00"
-  },
-  {
    "key": "b5560d21771966cc",
    "kind": "standard",
    "origin": "DUB",
@@ -208,7 +111,7 @@
    "bonus": 1.0,
    "discount": 0.595,
    "bench": 990,
-   "found_at": "2026-12-10T10:21:01.585916+00:00"
+   "found_at": "2026-12-11T03:40:10.143653+00:00"
   }
  ],
  "instant_log": [],

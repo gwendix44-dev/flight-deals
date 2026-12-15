@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-15T02:40:24.426323+00:00",
- "last_scan": "2026-12-15T02:40:24.426323+00:00",
- "offers": 3291,
+ "updated": "2026-12-15T22:08:23.116927+00:00",
+ "last_scan": "2026-12-15T22:08:23.116927+00:00",
+ "offers": 3362,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 12:00",
+ "next_slot": "demain 12:00",
  "last_slot": {
   "id": "2026-12-11@19:00",
   "label": "Publication de 19h",
@@ -25,46 +25,45 @@
  },
  "best_missed": [
   "6.3/11 ORY→MCT 330€ avec bagages (séjour ~876€) : Prix 1.9/3 · Budget 1.0/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1",
-  "6.0/11 CDG→JKT 582€ avec bagages (séjour ~969€) : Prix 1.9/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1",
+  "6.1/11 CDG→JKT 570€ avec bagages (séjour ~969€) : Prix 2.0/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1",
   "6.0/11 ORY→MCT 345€ avec bagages (séjour ~876€) : Prix 1.7/3 · Budget 0.9/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.2/1"
  ],
  "rejections": [
   [
    "séjour trop court pour la distance",
-   953
+   1012
   ],
   [
    "budget total dépassé",
-   936
+   952
   ],
   [
    "séjour au-delà de 3 semaines",
-   335
+   346
   ],
   [
    "trop d'escales",
-   278
-  ],
-  [
-   "départ dans moins de 10 jours",
-   246
+   279
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   226
+   228
+  ],
+  [
+   "départ dans moins de 10 jours",
+   227
   ],
   [
    "départ au-delà de 6 mois",
-   38
+   39
   ],
   [
    "destination refusée",
-   23
+   24
   ]
  ],
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-15T12:00:14.770604+00:00"
+ "source": "scan"
 }

@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-18T22:31:02.065064+00:00",
- "last_scan": "2026-12-18T22:31:02.065064+00:00",
- "offers": 3368,
+ "updated": "2026-12-19T01:40:15.773753+00:00",
+ "last_scan": "2026-12-19T01:40:15.773753+00:00",
+ "offers": 3352,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "demain 12:00",
+ "next_slot": "aujourd'hui 12:00",
  "last_slot": {
   "id": "2026-12-18@19:00",
   "label": "Publication de 19h",
@@ -24,9 +24,9 @@
   ]
  },
  "best_missed": [
-  "7.4/11 MAD→ALA 300€ avec bagages (séjour ~598€) : Prix 2.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
+  "7.4/11 MAD→ALA 301€ avec bagages (séjour ~598€) : Prix 2.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
   "6.7/11 DUB→AUH 162€ avec bagages (séjour ~1145€) : Prix 3.0/3 · Budget 0.3/2 · Destination 0.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-  "6.5/11 MAD→ALA 354€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.4/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+  "6.4/11 MAD→ALA 355€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.4/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
  ],
  "rejections": [
   [
@@ -35,27 +35,27 @@
   ],
   [
    "budget total dépassé",
-   910
+   901
   ],
   [
    "séjour au-delà de 3 semaines",
-   321
+   306
   ],
   [
    "trop d'escales",
    305
   ],
   [
+   "départ dans moins de 10 jours",
+   250
+  ],
+  [
    "pays exclu (Europe / Afrique du Nord / refus)",
    237
   ],
   [
-   "départ dans moins de 10 jours",
-   232
-  ],
-  [
    "départ au-delà de 6 mois",
-   39
+   33
   ],
   [
    "destination refusée",

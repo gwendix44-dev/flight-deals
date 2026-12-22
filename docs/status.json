@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-22T17:13:43.670640+00:00",
- "last_scan": "2026-12-22T17:13:43.670640+00:00",
- "offers": 3202,
+ "updated": "2026-12-22T21:56:28.332364+00:00",
+ "last_scan": "2026-12-22T21:56:28.332364+00:00",
+ "offers": 3173,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 19:00",
+ "next_slot": "demain 12:00",
  "last_slot": {
   "id": "2026-12-21@12:00",
   "label": "Publication de 12h",
@@ -31,19 +31,19 @@
  "rejections": [
   [
    "séjour trop court pour la distance",
-   957
+   936
   ],
   [
    "budget total dépassé",
-   811
+   813
   ],
   [
    "départ dans moins de 10 jours",
-   360
+   344
   ],
   [
    "séjour au-delà de 3 semaines",
-   283
+   299
   ],
   [
    "trop d'escales",
@@ -51,7 +51,7 @@
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   232
+   233
   ],
   [
    "destination refusée",
@@ -59,7 +59,7 @@
   ],
   [
    "départ au-delà de 6 mois",
-   14
+   13
   ]
  ],
  "prefs": [

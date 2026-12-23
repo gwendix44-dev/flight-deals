@@ -111,7 +111,104 @@
    "bonus": 0.0,
    "discount": 0.545,
    "bench": 662,
-   "found_at": "2026-12-23T01:53:37.186484+00:00"
+   "found_at": "2026-12-23T07:58:36.842169+00:00"
+  },
+  {
+   "key": "df91fbaf74130a62",
+   "kind": "standard",
+   "origin": "MAD",
+   "origin_city": "Madrid",
+   "dest": "JKT",
+   "dest_city": "Jakarta",
+   "country": "ID",
+   "region": "asie",
+   "km": 12155,
+   "price": 542,
+   "flight_price": 542,
+   "transfers": 1,
+   "airline": "Saudia",
+   "airline_code": "SV",
+   "depart": "2027-03-01",
+   "return": "2027-03-15",
+   "stay_days": 14,
+   "dates_unconfirmed": false,
+   "source": "travelpayouts",
+   "title": "",
+   "flagged_error": false,
+   "baggage": {
+    "status": "included",
+    "surcharge": 0.0,
+    "airline": "Saudia",
+    "site": "https://www.saudia.com",
+    "warning": ""
+   },
+   "aircraft": {
+    "status": "unverified",
+    "note": "Avec escale : type d'avion des tronçons à vérifier (gros-porteur obligatoire au-delà de 5 h)."
+   },
+   "positioning": 120,
+   "stay": {
+    "days": 14,
+    "per_day": 69.2,
+    "total": 969,
+    "lines": {
+     "Hébergement (chambre privée, 22 €/nuit)": 308,
+     "Repas": 126,
+     "Transports locaux": 84,
+     "Activités": 84,
+     "Mini-trip : train/bus A/R vers une autre ville (2 × 3 j)": 100,
+     "Visa / autorisation": 30,
+     "Assurance": 31,
+     "Transferts + SIM": 45,
+     "Marge": 162
+    },
+    "lodging_type": "chambre privée",
+    "lodging_night": 22,
+    "mini_trips": 2,
+    "visa_note": "visa à l'arrivée",
+    "peak_days": 0
+   },
+   "total": 1631,
+   "cap": 2500,
+   "stopover": null,
+   "hours": 17.7,
+   "flight_number": "SV 220",
+   "links": {
+    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20MAD%20to%20CGK%20on%202027-03-01%20through%202027-03-15",
+    "airline": "https://www.saudia.com",
+    "offer": "https://www.aviasales.com/search/MAD0103JKT15031?t=SV18039147001804003200001115MADJEDCGK18050709001805117100001130CGKJEDMAD_b56c4916c06b16a3a90e4d31bab2f540_47869&search_date=23122026&expected_price_uuid=01a2a173-5845-8030-a1e9-913fdd2cfb62&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=TnFzDPhUrREeYX1rihYtIQ&expected_price_source=share&expected_price_currency=eur&expected_price=542"
+   },
+   "score": 7.2,
+   "detail": {
+    "Prix": [
+     2.4,
+     3
+    ],
+    "Budget": [
+     1.7,
+     2
+    ],
+    "Destination": [
+     1.0,
+     1.5
+    ],
+    "Vol": [
+     0.7,
+     1.5
+    ],
+    "Durée": [
+     1.0,
+     1
+    ],
+    "Économie globale": [
+     0.3,
+     1
+    ]
+   },
+   "bonus": 0.0,
+   "discount": 0.517,
+   "bench": 1122,
+   "found_at": "2026-12-23T07:58:36.842169+00:00"
   }
  ],
  "instant_log": [],

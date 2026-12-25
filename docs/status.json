@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-25T06:37:56.450380+00:00",
- "last_scan": "2026-12-25T06:37:56.450380+00:00",
- "offers": 3199,
+ "updated": "2026-12-25T14:16:48.703046+00:00",
+ "last_scan": "2026-12-25T14:16:48.703046+00:00",
+ "offers": 3161,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 12:00",
+ "next_slot": "aujourd'hui 19:00",
  "last_slot": {
   "id": "2026-12-24@19:00",
   "label": "Publication de 19h",
@@ -25,33 +25,33 @@
  },
  "best_missed": [
   "7.4/11 MAD→ALA 301€ avec bagages (séjour ~598€) : Prix 2.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-  "6.4/11 MAD→ALA 355€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.4/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-  "6.1/11 CDG→JKT 573€ avec bagages (séjour ~969€) : Prix 2.0/3 · Budget 0.9/2 · Destination 1.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.4/1"
+  "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
+  "6.4/11 MAD→ALA 355€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.4/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   909
+   888
   ],
   [
    "séjour trop court pour la distance",
-   862
+   859
   ],
   [
    "départ dans moins de 10 jours",
-   352
+   343
   ],
   [
    "séjour au-delà de 3 semaines",
-   300
+   294
   ],
   [
    "trop d'escales",
-   256
+   257
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   235
+   232
   ],
   [
    "destination refusée",
@@ -65,6 +65,5 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-25T10:25:40.481687+00:00"
+ "source": "scan"
 }

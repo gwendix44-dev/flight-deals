@@ -74,6 +74,8 @@ def run_scan(now=None, token=None, push=None, issue=None, fetch=None, rss=None, 
     valid = make_valid(cfg, prefs, today)
     push = push or notify.send_push
     issue = issue or github.create_issue
+    if not cfg["publication"].get("create_issues", True):
+        issue = lambda d: None  # plus d'Issue par offre : plus d'e-mails GitHub, le refus se fait dans l'appli
     pubcfg = cfg["publication"]
 
     state = PB.load_state()

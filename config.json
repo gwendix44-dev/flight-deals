@@ -145,7 +145,8 @@
     "good_deals_per_slot": 4,
     "instant_per_scan": 3,
     "instant_per_day": 4,
-    "instant_min_gap_minutes": 10
+    "instant_min_gap_minutes": 10,
+    "create_issues": false
   },
   "stopovers": {
     "enabled": true,

@@ -17,6 +17,12 @@ class ScanBase(unittest.TestCase):
     def tearDown(self):
         stop(self._ps)
 
+    def cfg(self):
+        import copy
+        c = copy.deepcopy(RAW)
+        c["publication"]["create_issues"] = True  # les tests vérifient aussi le chemin avec Issues
+        return c
+
     def issue(self, d):
         self.n += 1
         self.issues.append(d["key"])
@@ -24,7 +30,7 @@ class ScanBase(unittest.TestCase):
 
     def scan(self, rows, now, prefs=None, rss=None):
         return main.run_scan(now=now, token="t", push=lambda *a, **k: self.pushes.append((a, k)), issue=self.issue,
-                             fetch=fake_fetch(rows), rss=rss or (lambda u: b"<rss></rss>"), errors=[], cfg=RAW,
+                             fetch=fake_fetch(rows), rss=rss or (lambda u: b"<rss></rss>"), errors=[], cfg=self.cfg(),
                              prefs=prefs if prefs is not None else P.load())
 
 
@@ -167,3 +173,11 @@ class Fuzz(ScanBase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NoIssues(ScanBase):
+    def test_no_issue_created_by_default(self):
+        st, s = main.run_scan(now=noon(), token="t", push=lambda *a, **k: None, issue=self.issue, fetch=fake_fetch(GOOD),
+                              rss=lambda u: b"<rss></rss>", errors=[], cfg=RAW, prefs=P.load())
+        self.assertEqual(self.issues, [])
+        self.assertGreater(s["last_slot"]["standard"], 0)

@@ -330,9 +330,20 @@ async function postIssue(title, body) {
     body: JSON.stringify({ title, body }) });
   if (!r.ok) throw new Error("GitHub " + r.status);
 }
+const queue = () => JSON.parse(localStorage.getItem("fd_queue") || "[]");
+const saveQueue = q => localStorage.setItem("fd_queue", JSON.stringify(q));
+async function flushQueue() {
+  if (!getToken()) return 0;
+  let q = queue(), sent = 0;
+  while (q.length) {
+    try { await postIssue(q[0].title, q[0].body); q.shift(); sent++; saveQueue(q); } catch (e) { break; }
+  }
+  return sent;
+}
+// Ne rouvre jamais GitHub : sans jeton ou hors ligne, le refus est gardé sur le téléphone et envoyé dès que possible.
 async function sendOrOpen(title, body) {
-  if (getToken()) { try { await postIssue(title, body); return true; } catch (e) { toast("Envoi direct impossible (" + e.message + ") : page GitHub ouverte"); } }
-  window.open(ghIssue(title, body), "_blank", "noopener"); return false;
+  const q = queue(); q.push({ title, body }); saveQueue(q);
+  return (await flushQueue()) > 0 && queue().length === 0;
 }
 function openCommand(cmd) { sendOrOpen("Commande : " + cmd, cmd + "\n").then(ok => ok && toast("Demande envoyée, prise en compte dans ~1 min")); }
 $("#sheetCancel").onclick = () => $("#sheet").classList.remove("on");
@@ -343,17 +354,17 @@ $("#sheetSend").onclick = async () => {
   state.pending.push(d.key); localStorage.setItem("fd_pending", JSON.stringify(state.pending));
   $("#sheet").classList.remove("on"); render();
   const ok = await sendOrOpen(`Refus : ${d.origin_city} → ${d.dest_city} ${d.price} €`, `deal:${d.key}\nissue:${d.issue || ""}\n---\n${text}`);
-  toast(ok ? "Offre supprimée ✓ (apprise en ~1 min)" : "Offre masquée. Touche « Create » sur GitHub.");
+  toast(ok ? "Offre supprimée ✓ (apprise en ~1 min)" : "Offre masquée ✓. Raison gardée ici, envoyée dès que le jeton est enregistré.");
 };
 function tokenUi() {
   const has = !!getToken();
-  $("#tokenState").textContent = has ? "✅ Jeton enregistré : « Refuser » envoie le refus directement, sans ouvrir GitHub." : "Sans jeton, « Refuser » ouvre une page GitHub à valider. Avec un jeton, tout se fait dans l'appli.";
+  $("#tokenState").textContent = has ? "✅ Jeton enregistré : « Refuser » envoie le refus directement, sans ouvrir GitHub." : "Sans jeton, « Refuser » masque l'offre mais la raison attend sur ce téléphone. Avec un jeton, elle est envoyée tout de suite.";
   $("#tokenForm").classList.toggle("hidden", has); $("#tokenDel").classList.toggle("hidden", !has);
-  $("#sheetNote").textContent = has ? "L'offre disparaît tout de suite et l'appli apprend ta raison automatiquement." : "L'offre disparaît tout de suite. GitHub s'ouvre ensuite avec le refus déjà écrit : touche « Create » sans modifier les 3 premières lignes.";
+  $("#sheetNote").textContent = has ? "L'offre disparaît tout de suite et l'appli apprend ta raison automatiquement." : "L'offre disparaît tout de suite. Sans jeton, la raison est gardée sur le téléphone et envoyée plus tard.";
 }
-$("#tokenSave").onclick = () => { const v = $("#tokenInput").value.trim(); if (!/^(github_pat_|ghp_)/.test(v)) return toast("Ce n'est pas un jeton GitHub"); localStorage.setItem("fd_token", v); $("#tokenInput").value = ""; tokenUi(); toast("Jeton enregistré"); };
+$("#tokenSave").onclick = () => { const v = $("#tokenInput").value.trim(); if (!/^(github_pat_|ghp_)/.test(v)) return toast("Ce n'est pas un jeton GitHub"); localStorage.setItem("fd_token", v); $("#tokenInput").value = ""; tokenUi(); flushQueue().then(n => toast(n ? "Jeton enregistré · " + n + " refus envoyé(s)" : "Jeton enregistré")); };
 $("#tokenDel").onclick = () => { localStorage.removeItem("fd_token"); tokenUi(); };
-tokenUi();
+tokenUi(); flushQueue();
 
 /* --- Navigation --- */
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { state.tab = t.dataset.tab; state.filter = "all"; render(); });

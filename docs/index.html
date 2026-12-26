@@ -149,7 +149,7 @@ textarea{width:100%;min-height:70px;border-radius:14px;border:1px solid var(--li
 
 <script>
 const REPO = "gwendix44-dev/flight-deals";
-const VAPID_PUBLIC = "BKH9qc1jDaLuszDQqgLSNQ4FDDbhJitb_ycqO_F_PxhQjp3S_fQfVaVXSFuM80AaT6-oUQ2OtVju0lL06Moq2Tc";
+const VAPID_PUBLIC = "BCAPuW-XG8se1V2M6f7dWwsSR3dyCZYBlySUrGZZHZ_C-LEeSKh4-I-zJvQbdv94qjZvRURc_b-2_LEpdELpv1A";
 const REASONS = ["Trop cher","Trop loin","Trop proche","Séjour trop court","Séjour trop long","Trop d'escales","Avion pas adapté","Billets séparés","Pas envie","Mauvaise période","Trop touristique","Pas assez exceptionnel"];
 const REGION = {"asie":"Asie","moyen-orient":"Moyen-Orient","afrique":"Afrique","amerique-nord":"Amérique du Nord","amerique-latine":"Amérique latine","oceanie":"Océanie","autre":"Autre"};
 const $ = s => document.querySelector(s);
@@ -361,17 +361,23 @@ $("#btnRefresh").onclick = () => load().then(() => toast("Actualisé"));
 
 /* --- Notifications natives --- */
 const b64 = s => { const p = "=".repeat((4 - s.length % 4) % 4), r = atob((s + p).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from([...r].map(c => c.charCodeAt(0))); };
+function sameKey(sub) {
+  try { const k = new Uint8Array(sub.options.applicationServerKey), w = b64(VAPID_PUBLIC); return k.length === w.length && k.every((x, i) => x === w[i]); } catch { return true; }
+}
 async function pushInit() {
   const st = $("#pushState"), b = $("#btnPush");
   if (!("serviceWorker" in navigator) || !("PushManager" in window)) { st.textContent = "Notifications indisponibles ici. Sur iPhone : installe l'appli sur l'écran d'accueil puis ouvre-la depuis l'icône."; b.classList.add("hidden"); return; }
   const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription();
-  if (sub) { st.textContent = "✅ Notifications activées sur cet appareil."; b.textContent = "Recopier le texte d'abonnement"; $("#btnCopy").classList.remove("hidden"); window._sub = JSON.stringify(sub); $("#pushHelp").classList.remove("hidden"); }
+  if (sub && !sameKey(sub)) { st.textContent = "⚠ Abonnement ancien : touche « Activer » pour le renouveler."; }
+  else if (sub) { st.textContent = "✅ Notifications activées sur cet appareil."; b.textContent = "Recopier le texte d'abonnement"; $("#btnCopy").classList.remove("hidden"); window._sub = JSON.stringify(sub); $("#pushHelp").classList.remove("hidden"); }
 }
 $("#btnPush").onclick = async () => {
   try {
     if (await Notification.requestPermission() !== "granted") return toast("Autorisation refusée");
     const reg = await navigator.serviceWorker.ready;
-    const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(VAPID_PUBLIC) });
+    let sub = await reg.pushManager.getSubscription();
+    if (sub && !sameKey(sub)) { await sub.unsubscribe(); sub = null; }  // abonnement fait avec une ancienne clé : on le refait
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(VAPID_PUBLIC) });
     window._sub = JSON.stringify(sub); $("#btnCopy").classList.remove("hidden"); $("#pushHelp").classList.remove("hidden"); $("#pushState").textContent = "✅ Activé. Copie le texte ci-dessous dans GitHub."; toast("Notifications activées");
   } catch (e) { toast("Échec : " + e.message); }
 };

@@ -7,9 +7,26 @@ import os
 SITE = "https://gwendix44-dev.github.io/flight-deals/"
 
 
+def clean_key(raw: str) -> str:
+    """Retire espaces, retours à la ligne et guillemets collés par erreur autour de la clé."""
+    k = (raw or "").strip().strip("\"'").strip()
+    return k if k.startswith("-----BEGIN") else "".join(k.split())
+
+
+def diagnose_key(key: str) -> str:
+    """Décrit la FORME de la clé (jamais sa valeur) pour aider à corriger le secret."""
+    if not key:
+        return "VAPID_PRIVATE_KEY est vide."
+    if len(key) == 87 and key.startswith("B"):
+        return "Tu as collé la clé PUBLIQUE (87 caractères). Il faut la clé PRIVÉE : 43 caractères."
+    if key.startswith("-----BEGIN"):
+        return "Clé au format PEM."
+    return f"La clé fait {len(key)} caractères ; une clé privée valide en fait 43."
+
+
 def send_push(title: str, body: str, tag: str = "flight-deals", url: str = "./?fresh=1", sender=None) -> bool:
     """Envoie une notification. Renvoie False (sans planter) si la configuration manque ou si l'envoi échoue."""
-    key, sub = os.environ.get("VAPID_PRIVATE_KEY", "").strip(), os.environ.get("PUSH_SUBSCRIPTION", "").strip()
+    key, sub = clean_key(os.environ.get("VAPID_PRIVATE_KEY", "")), os.environ.get("PUSH_SUBSCRIPTION", "").strip()
     if not key or not sub:
         print("[push] non configuré (VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTION absents)")
         return False
@@ -25,6 +42,7 @@ def send_push(title: str, body: str, tag: str = "flight-deals", url: str = "./?f
         return True
     except Exception as e:
         print(f"[push] échec : {type(e).__name__}: {str(e)[:200]}")
+        print("[push] diagnostic : " + diagnose_key(key))
         return False
 
 

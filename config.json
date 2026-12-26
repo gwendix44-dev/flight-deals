@@ -135,7 +135,7 @@
       "19:00"
     ],
     "timezone": "Europe/Paris",
-    "catch_up_hours": 3,
+    "catch_up_hours": 5,
     "per_slot_standard": 3,
     "per_slot_business": 3,
     "max_per_region": 2,

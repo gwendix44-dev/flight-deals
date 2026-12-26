@@ -139,11 +139,11 @@ class Slots(unittest.TestCase):
         due = slots.due_slot(datetime(2027, 7, 1, 10, 5, tzinfo=timezone.utc), {}, CFG)
         self.assertEqual(due[0], "2027-07-01@12:00")
 
-    def test_catch_up_within_3h_only_once(self):
+    def test_catch_up_within_window_only_once(self):
         t = datetime(2026, 11, 21, 13, 30, tzinfo=timezone.utc)
         self.assertIsNotNone(slots.due_slot(t, {}, CFG))
         self.assertIsNone(slots.due_slot(t, {"2026-11-21@12:00": "x"}, CFG))
-        self.assertIsNone(slots.due_slot(datetime(2026, 11, 21, 14, 30, tzinfo=timezone.utc), {}, CFG))
+        self.assertIsNone(slots.due_slot(datetime(2026, 11, 21, 16, 30, tzinfo=timezone.utc), {}, CFG))
 
 
 class Sources(unittest.TestCase):
@@ -212,3 +212,10 @@ class StayModel(unittest.TestCase):
     def test_almaty_week_is_realistic(self):
         d = date(2027, 3, 1)
         self.assertGreater(costs.stay_cost("KZ", d, d + timedelta(7), CFG)["total"], 450)
+
+
+class PushKey(unittest.TestCase):
+    def test_clean_and_diagnose(self):
+        self.assertEqual(notify.clean_key('  "abc def\n" '), "abcdef")
+        self.assertIn("PUBLIQUE", notify.diagnose_key("B" + "x" * 86))
+        self.assertIn("43", notify.diagnose_key("x" * 20))

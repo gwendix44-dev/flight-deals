@@ -1,7 +1,10 @@
 name: scan-flights
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub n'en exécute en pratique qu'environ 1 par heure : le code tolère ce retard
+    - cron: "*/15 * * * *"   # GitHub en exécute bien moins en pratique (parfois 1 toutes les 4-6 h) : le code tolère ce retard
+    # passages ciblés juste avant 12h et 19h (heure de Paris, été et hiver) pour ne pas rater un créneau
+    - cron: "50 9,10 * * *"
+    - cron: "50 16,17 * * *"
   workflow_dispatch: {}
 
 permissions:

@@ -128,8 +128,8 @@
    "transfers": 0,
    "airline": "?",
    "airline_code": "",
-   "depart": "2027-02-09",
-   "return": "2027-02-21",
+   "depart": "2027-02-10",
+   "return": "2027-02-22",
    "stay_days": 12,
    "dates_unconfirmed": true,
    "source": "rss:www.mydealz.de",
@@ -174,7 +174,8 @@
    "hours": 11.2,
    "flight_number": "",
    "links": {
-    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20AMS%20to%20ICN%20on%202027-02-09%20through%202027-02-21",
+    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20AMS%20to%20ICN%20on%202027-02-10%20through%202027-02-22",
+    "skyscanner": "https://www.skyscanner.fr/transport/vols/ams/icn/270210/270222/?adultsv2=1&cabinclass=economy&preferdirects=false&currency=EUR",
     "airline": "",
     "offer": "https://www.mydealz.de/deals/fur-langerreisende-budapest-seoul-227-eur-inkl25kg-gepackhandgepackitem-fur-120-eur-weiter-nach-guam-2901910?utm_source=rss&utm_medium=rss&utm_campaign=group-reisen&utm_content=fur-langerreisende-budapest-seoul-227-eur-inkl25kg-gepackhandgepackitem-fur-120-eur-weiter-nach-guam-2901910"
    },
@@ -208,7 +209,7 @@
    "bonus": 0.0,
    "discount": 0.654,
    "bench": 834,
-   "found_at": "2026-12-26T21:19:52.612936+00:00"
+   "found_at": "2026-12-26T23:51:27.839837+00:00"
   }
  ],
  "instant_log": [],

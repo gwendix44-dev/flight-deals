@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-26T10:24:31.971346+00:00",
- "last_scan": "2026-12-26T10:24:31.971346+00:00",
- "offers": 3160,
+ "updated": "2026-12-26T16:32:01.348214+00:00",
+ "last_scan": "2026-12-26T16:32:01.348214+00:00",
+ "offers": 3154,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 12:00",
+ "next_slot": "aujourd'hui 19:00",
  "last_slot": {
   "id": "2026-12-25@19:00",
   "label": "Publication de 19h",
@@ -26,36 +26,36 @@
  "best_missed": [
   "6.7/11 ORY→ALA 349€ avec bagages (séjour ~668€) : Prix 1.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
   "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-  "6.4/11 DUB→ALA 338€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+  "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
  ],
  "rejections": [
   [
    "budget total dépassé",
-   895
+   890
   ],
   [
    "séjour trop court pour la distance",
-   857
+   851
   ],
   [
    "départ dans moins de 10 jours",
-   326
+   335
   ],
   [
    "séjour au-delà de 3 semaines",
-   294
+   298
   ],
   [
    "trop d'escales",
-   271
+   263
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   226
+   224
   ],
   [
    "destination refusée",
-   22
+   25
   ],
   [
    "avion monocouloir au-delà de 5 h",

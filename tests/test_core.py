@@ -219,3 +219,11 @@ class PushKey(unittest.TestCase):
         self.assertEqual(notify.clean_key('  "abc def\n" '), "abcdef")
         self.assertIn("PUBLIQUE", notify.diagnose_key("B" + "x" * 86))
         self.assertIn("43", notify.diagnose_key("x" * 20))
+
+
+class GbpTitle(unittest.TestCase):
+    def test_pound_price_parsed(self):
+        from flightdeals import sources
+        o = sources.parse_deal_title("Error fare: Dublin to Johannesburg for only £195", "x")
+        self.assertIsNotNone(o)
+        self.assertGreater(o.price, 195)

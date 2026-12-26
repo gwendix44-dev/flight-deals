@@ -110,6 +110,7 @@ def fetch_oneways(origin, token, months, destination=None, direct=True, unique=T
 # ---------------------------------------------------------------------------- RSS
 PRICE_RE = re.compile(r"(?:€\s?(\d{2,5})|(\d{2,5})\s?(?:€|eur\b|euros?\b))", re.I)
 USD_RE = re.compile(r"\$\s?(\d{2,5})")
+GBP_RE = re.compile(r"£\s?(\d{2,5})")
 ERR_WORDS = ("error fare", "mistake", "erreur", "glitch", "bug")
 
 
@@ -119,10 +120,13 @@ def parse_deal_title(title: str, link: str = "", source: str = "rss") -> Offer |
     if m:
         price = float(m.group(1) or m.group(2))
     else:
-        mu = USD_RE.search(title)
-        if not mu:
+        mu, mg = USD_RE.search(title), GBP_RE.search(title)
+        if mu:
+            price = float(mu.group(1)) * 0.92
+        elif mg:
+            price = float(mg.group(1)) * 1.15
+        else:
             return None
-        price = float(mu.group(1)) * 0.92
     if "one way" in t or "one-way" in t or "aller simple" in t:
         return None
     sep = " to " if " to " in t else (" à " if " à " in t else None)

@@ -257,7 +257,7 @@ function card(d) {
   const stayRows = Object.entries(d.stay.lines).filter(([, v]) => v).map(([k, v]) => el("div", {}, el("span", { text: k }), el("b", { text: eur(v) })));
   if (d.positioning) stayRows.push(el("div", {}, el("span", { text: `Trajet jusqu'à ${d.origin_city} (A/R)` }), el("b", { text: eur(d.positioning) })));
 
-  const fly = safeUrl(d.links.verify), air = safeUrl(d.links.airline), off = safeUrl(d.links.offer);
+  const fly = safeUrl(d.links.verify), air = safeUrl(d.links.airline), sky = safeUrl(d.links.skyscanner), off = /^rss/.test(d.source || "") ? safeUrl(d.links.offer) : "";
   const refuse = el("button", { class: "btn refuse", text: "👎 Refuser", onclick: () => openSheet(d) });
 
   return el("div", { class: "card" + (d.score >= 10 ? " gold" : "") },
@@ -278,9 +278,11 @@ function card(d) {
       el("div", {}, el("span", { text: "Total séjour" }), el("b", { text: eur(d.stay.total) })),
       d.stay.visa_note ? el("div", { text: "Visa : " + d.stay.visa_note }) : null)),
     el("div", { class: "btns" },
-      fly ? el("a", { class: "btn", href: fly, target: "_blank", rel: "noopener noreferrer", text: "1 · Vérifier en direct" }) : null,
-      (off || air) ? el("a", { class: "btn alt", href: off || air, target: "_blank", rel: "noopener noreferrer", text: off ? "2 · Ce vol, au prix de l'offre" : "2 · Site de " + (d.airline || "la compagnie") }) : null,
-      (off && air) ? el("a", { class: "btn alt", style: "grid-column:1/-1;padding:9px;font-weight:600;font-size:13px", href: air, target: "_blank", rel: "noopener noreferrer", text: "Accueil du site de " + (d.airline || "la compagnie") }) : null,
+      fly ? el("a", { class: "btn", href: fly, target: "_blank", rel: "noopener noreferrer", text: "1 · Google Flights" }) : null,
+      sky ? el("a", { class: "btn alt", href: sky, target: "_blank", rel: "noopener noreferrer", text: "2 · Skyscanner" }) : null,
+      air ? el("a", { class: "btn alt", style: "grid-column:1/-1;padding:9px;font-weight:600;font-size:13px", href: air, target: "_blank", rel: "noopener noreferrer", text: "3 · Site de " + (d.airline || "la compagnie") }) : null,
+      el("div", { class: "rows", style: "grid-column:1/-1;font-size:12px;opacity:.8", text: "Achète uniquement chez la compagnie, sur Google Flights ou sur Skyscanner, jamais via un revendeur." }),
+      off ? el("a", { style: "grid-column:1/-1;font-size:12px;opacity:.7;text-align:center", href: off, target: "_blank", rel: "noopener noreferrer", text: "Annonce d'origine (source, pas pour acheter)" }) : null,
       refuse));
 }
 

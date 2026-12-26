@@ -6,7 +6,7 @@ from datetime import date, timedelta
 from . import aircraft, scoring
 from .baggage import baggage_for
 from .costs import positioning, stay_cost
-from .links import google_flights_url
+from .links import google_flights_url, skyscanner_url
 from .model import Offer
 from .util import tier, tier_index
 from .world import city, country, dest_airports, distance_km, region_of, world
@@ -96,7 +96,8 @@ def evaluate(o: Offer, cfg: dict, prefs: dict, history: dict, today: date):
         "baggage": bag, "aircraft": {"status": status, "note": anote}, "positioning": round(pos),
         "stay": st, "total": round(total), "cap": cap, "stopover": o.stopover,
         "hours": round(hours, 1), "flight_number": (o.airline + " " + o.flight_number).strip() if o.flight_number else "",
-        "links": {"verify": google_flights_url(o, airports), "airline": bag["site"], "offer": o.link},
+        "links": {"verify": google_flights_url(o, airports), "skyscanner": skyscanner_url(o, airports), "airline": bag["site"],
+                  "offer": o.link if o.source.startswith("rss") else ""},  # jamais de lien Aviasales / revendeur
     }
     if business:
         if km < bcfg["min_km"]:

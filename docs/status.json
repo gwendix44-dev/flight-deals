@@ -1,8 +1,8 @@
 {
  "ok": true,
- "updated": "2026-12-25T23:39:47.113769+00:00",
- "last_scan": "2026-12-25T23:39:47.113769+00:00",
- "offers": 3175,
+ "updated": "2026-12-26T03:21:19.425927+00:00",
+ "last_scan": "2026-12-26T03:21:19.425927+00:00",
+ "offers": 3181,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
@@ -31,11 +31,11 @@
  "rejections": [
   [
    "budget total dépassé",
-   883
+   882
   ],
   [
    "séjour trop court pour la distance",
-   878
+   880
   ],
   [
    "départ dans moins de 10 jours",
@@ -43,15 +43,15 @@
   ],
   [
    "séjour au-delà de 3 semaines",
-   294
+   296
   ],
   [
    "trop d'escales",
-   275
+   276
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   226
+   227
   ],
   [
    "destination refusée",
@@ -65,6 +65,5 @@
  "prefs": [
   "Destinations exclues : SID."
  ],
- "source": "scan",
- "last_combos": "2026-12-26T01:09:01.855376+00:00"
+ "source": "scan"
 }

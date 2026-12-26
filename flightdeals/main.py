@@ -93,9 +93,11 @@ def run_scan(now=None, token=None, push=None, issue=None, fetch=None, rss=None, 
     deals, rejects = evaluate_all(offers, cfg, prefs, hist, today)
     H.update(hist, offers, today)
     pubs = cfg["scoring"]["publish"]
-    cands = sorted([d for d in deals if d["score"] >= pubs], key=lambda d: -d["score"])
-    goods = [d for d in deals if cfg["scoring"]["good_deal"] <= d["score"] < pubs and d["kind"] != "business"]
-    missed = sorted([d for d in deals if d["score"] < pubs], key=lambda d: -d["score"])[:3]
+    errp = cfg["scoring"].get("error_publish", pubs)
+    is_ok = lambda d: d["score"] >= pubs or (d.get("flagged_error") and d["kind"] != "business" and d["score"] >= errp)
+    cands = sorted([d for d in deals if is_ok(d)], key=lambda d: -d["score"])
+    goods = [d for d in deals if cfg["scoring"]["good_deal"] <= d["score"] < pubs and d["kind"] != "business" and not is_ok(d)]
+    missed = sorted([d for d in deals if not is_ok(d)], key=lambda d: -d["score"])[:3]
 
     # Revérification pour les dates exactes (au plus 25 appels)
     verified, checks = [], 0
@@ -128,7 +130,8 @@ def run_scan(now=None, token=None, push=None, issue=None, fetch=None, rss=None, 
     state["good"] = list(gmap.values())
 
     # 10/10 : double observation >= 10 min, plafonds 3 par scan et 4 par jour
-    tens = [d for d in verified if d["score"] >= cfg["scoring"]["instant"]]
+    tens = [d for d in verified if d["score"] >= cfg["scoring"]["instant"]
+            or (d.get("flagged_error") and d["kind"] != "business" and d["score"] >= errp)]
     watch = PB.load_watch()
     ready, new_watch = PB.confirm_instant(tens, watch, now, cfg)
     sent_today = sum(1 for t in state["instant_log"] if t[:10] == today.isoformat())
@@ -143,7 +146,7 @@ def run_scan(now=None, token=None, push=None, issue=None, fetch=None, rss=None, 
         d["issue"] = issue(d)
         state["published"].append(d)
         state["reserve"] = [r for r in state["reserve"] if r["key"] != d["key"]]
-        push(f"🚨 10/10 : {d['origin_city']} → {d['dest_city']} {d['price']} €", f"Note {d['score']}/11 · {d['depart']} → {d['return']}. Vérifie avant d'acheter.", tag="instant")
+        push(("⚡ Tarif erreur : " if d.get("flagged_error") and d["score"] < cfg["scoring"]["instant"] else "🚨 10/10 : ") + f"{d['origin_city']} → {d['dest_city']} {d['price']} €", f"Note {d['score']}/11 · {d['depart']} → {d['return']}. Vérifie avant d'acheter.", tag="instant")
         state["instant_log"].append(now.isoformat())
         n_instant += 1
     if write:

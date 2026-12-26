@@ -114,6 +114,9 @@ def evaluate(o: Offer, cfg: dict, prefs: dict, history: dict, today: date):
     if total > cap:
         return None, "budget total dépassé"
     med = scoring.hist_median(history, o.origin, o.dest)
+    if med and o.price <= cfg["scoring"].get("anomaly_ratio", 0.55) * med and not o.source.startswith("rss"):
+        base["flagged_error"] = o.flagged_error = True  # prix anormalement bas vs l'historique de la ligne
+        base["anomaly"] = True
     sc = scoring.score_standard(
         price=flight_price, km=km, total=total, cap=cap, stay_days=stay_days, stay_min=smin, stay_cost=stay_total,
         dest=o.dest, transfers=o.transfers, aircraft_status=status, separate_tickets=bool(o.stopover),

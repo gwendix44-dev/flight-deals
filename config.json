@@ -120,7 +120,8 @@
     "overall_ratio_full": 0.55,
     "overall_ratio_zero": 0.9,
     "error_bench_discount": 0.75,
-    "error_history_ratio": 0.5
+    "error_history_ratio": 0.5,
+    "error_publish": 7.0
   },
   "business": {
     "max_price_eur": 800,
@@ -175,7 +176,11 @@
   },
   "rss_feeds": [
     "https://www.secretflying.com/feed/",
-    "https://www.fly4free.com/feed/"
+    "https://www.fly4free.com/feed/",
+    "https://www.dealabs.com/rss/groupe/voyages",
+    "https://www.mydealz.de/rss/gruppe/reisen",
+    "https://www.holidaypirates.com/feed",
+    "https://www.voyagespirates.fr/feed"
   ],
   "stale_scan_minutes": 90
 }

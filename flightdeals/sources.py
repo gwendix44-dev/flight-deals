@@ -108,39 +108,54 @@ def fetch_oneways(origin, token, months, destination=None, direct=True, unique=T
 
 
 # ---------------------------------------------------------------------------- RSS
-PRICE_RE = re.compile(r"(?:€\s?(\d{2,5})|(\d{2,5})\s?(?:€|eur\b|euros?\b))", re.I)
+PRICE_RE = re.compile(r"(?:€\s?(\d{2,5})|(\d{2,5})(?:[.,]\d{1,2})?\s?(?:€|eur\b|euros?\b))", re.I)
 USD_RE = re.compile(r"\$\s?(\d{2,5})")
 GBP_RE = re.compile(r"£\s?(\d{2,5})")
 ERR_WORDS = ("error fare", "mistake", "erreur", "glitch", "bug")
 
 
+SKIP_WORDS = ("hotel", "hôtel", "séjour", "sejour", "circuit", "croisière", "cruise", "all inclusive", "all-inclusive",
+              "tout compris", "p.p.", "per night", "/double", "train ", "couchette", "bus ", "location de voiture",
+              "mystery", "last minute", "dernière minute", "ferienhaus", "camping", "pauschalreise")
+
+
+def _hits(t: str, table: dict) -> list[tuple[int, int, str]]:
+    out = []
+    for kw, code in table.items():
+        for m in re.finditer(r"(?<![a-zà-ÿ])" + re.escape(kw) + r"(?![a-zà-ÿ])", t):
+            out.append((m.start(), m.end(), code))
+    return sorted(out)
+
+
 def parse_deal_title(title: str, link: str = "", source: str = "rss") -> Offer | None:
-    t = title.lower()
-    m = PRICE_RE.search(title)
+    """Titre d'un blog de bons plans -> Offer (ou None). Gère € $ £, 'from X to Y', 'Paris <=> Séoul',
+    'Flüge nach Séoul von Berlin', 'Open-jaw'. Les hôtels, séjours, circuits et trains sont ignorés."""
+    t = html.unescape(title).lower()
+    if any(w in t for w in SKIP_WORDS):
+        return None
+    m = PRICE_RE.search(t)
     if m:
         price = float(m.group(1) or m.group(2))
     else:
-        mu, mg = USD_RE.search(title), GBP_RE.search(title)
+        mu, mg = USD_RE.search(t), GBP_RE.search(t)
         if mu:
             price = float(mu.group(1)) * 0.92
         elif mg:
             price = float(mg.group(1)) * 1.15
         else:
             return None
-    if "one way" in t or "one-way" in t or "aller simple" in t:
+    if "one way" in t or "one-way" in t or "aller simple" in t or "nur hinflug" in t:
         return None
-    sep = " to " if " to " in t else (" à " if " à " in t else None)
-    if not sep:
-        return None
-    head, rest = t.split(sep, 1)
     w = world()
-    origin = next((c for kw, c in w["origin_keywords"].items() if kw in head), None)
-    if not origin:
+    oh = _hits(t, w["origin_keywords"])
+    if not oh:
         return None
-    dest_kw = {**w["dest_keywords"]}
-    code = next((dest_kw[k] for k in sorted(dest_kw, key=len, reverse=True) if k in rest), None)
-    if not code:
+    origin = oh[0][2]
+    taken = [(a, b) for a, b, _ in oh]
+    dh = [h for h in _hits(t, w["dest_keywords"]) if not any(h[0] < b and a < h[1] for a, b in taken)]
+    if not dh:
         return None
+    code = dh[0][2]
     cabin = "business" if ("business" in t or "première" in t or "first class" in t) else "economy"
     return Offer(origin=origin, dest=code, price=price, cabin=cabin, link=link, source=source, title=title,
                  flagged_error=any(x in t for x in ERR_WORDS))

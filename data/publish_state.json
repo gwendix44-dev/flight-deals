@@ -1,6 +1,5 @@
 {
  "slots_done": {
-  "2026-12-17@19:00": "2026-12-17T19:09:44.681020+00:00",
   "2026-12-18@19:00": "2026-12-18T18:51:24.213104+00:00",
   "2026-12-19@12:00": "2026-12-19T12:53:46.326493+00:00",
   "2026-12-19@19:00": "2026-12-19T20:23:39.942801+00:00",
@@ -11,7 +10,8 @@
   "2026-12-24@19:00": "2026-12-24T20:21:30.062918+00:00",
   "2026-12-25@19:00": "2026-12-25T19:57:48.454406+00:00",
   "2026-12-26@19:00": "2026-12-26T20:26:30.429095+00:00",
-  "2026-12-27@19:00": "2026-12-27T21:07:31.581442+00:00"
+  "2026-12-27@19:00": "2026-12-27T21:07:31.581442+00:00",
+  "2026-12-28@19:00": "2026-12-28T18:57:00.419498+00:00"
  },
  "reserve": [],
  "published": [],
@@ -113,111 +113,13 @@
    "discount": 0.654,
    "bench": 834,
    "found_at": "2026-12-27T16:56:46.339155+00:00"
-  },
-  {
-   "key": "8ce459b78a882268",
-   "kind": "standard",
-   "origin": "LHR",
-   "origin_city": "Londres Heathrow",
-   "dest": "DPS",
-   "dest_city": "Bali",
-   "country": "ID",
-   "region": "asie",
-   "km": 12527,
-   "price": 422,
-   "flight_price": 482,
-   "transfers": 0,
-   "airline": "?",
-   "airline_code": "",
-   "depart": "2027-02-11",
-   "return": "2027-02-27",
-   "stay_days": 16,
-   "dates_unconfirmed": true,
-   "source": "rss:www.fly4free.com",
-   "title": "Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367",
-   "flagged_error": false,
-   "baggage": {
-    "status": "unknown",
-    "surcharge": 60.0,
-    "airline": "?",
-    "site": "",
-    "warning": "Compagnie inconnue : +60 € de bagages comptés par prudence."
-   },
-   "aircraft": {
-    "status": "unverified",
-    "note": "Type d'avion non confirmé pour cette ligne."
-   },
-   "positioning": 100,
-   "stay": {
-    "days": 16,
-    "per_day": 67.4,
-    "total": 1078,
-    "lines": {
-     "Hébergement (chambre privée, 22 €/nuit)": 352,
-     "Repas": 144,
-     "Transports locaux": 96,
-     "Activités": 96,
-     "Mini-trip : train/bus A/R vers une autre ville (2 × 3 j)": 100,
-     "Visa / autorisation": 30,
-     "Assurance": 35,
-     "Transferts + SIM": 45,
-     "Marge": 180
-    },
-    "lodging_type": "chambre privée",
-    "lodging_night": 22,
-    "mini_trips": 2,
-    "visa_note": "visa à l'arrivée",
-    "peak_days": 0
-   },
-   "total": 1660,
-   "cap": 2500,
-   "stopover": null,
-   "hours": 16.2,
-   "flight_number": "",
-   "links": {
-    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20LHR%20to%20DPS%20on%202027-02-11%20through%202027-02-27",
-    "skyscanner": "https://www.skyscanner.fr/transport/vols/lhr/dps/270211/270227/?adultsv2=1&cabinclass=economy&preferdirects=false&currency=EUR",
-    "airline": "",
-    "offer": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/"
-   },
-   "score": 7.0,
-   "detail": {
-    "Prix": [
-     2.9,
-     3
-    ],
-    "Budget": [
-     1.7,
-     2
-    ],
-    "Destination": [
-     0.0,
-     1.5
-    ],
-    "Vol": [
-     1.0,
-     1.5
-    ],
-    "Durée": [
-     1.0,
-     1
-    ],
-    "Économie globale": [
-     0.4,
-     1
-    ]
-   },
-   "bonus": 0.0,
-   "discount": 0.582,
-   "bench": 1152,
-   "found_at": "2026-12-28T08:00:32.480387+00:00"
   }
  ],
  "instant_log": [],
  "last_slot": {
-  "id": "2026-12-27@19:00",
+  "id": "2026-12-28@19:00",
   "label": "Publication de 19h",
-  "at": "2026-12-27T21:07:31.581442+00:00",
+  "at": "2026-12-28T18:57:00.419498+00:00",
   "standard": 0,
   "business": 0,
   "bons_plans": 1,
@@ -225,7 +127,7 @@
   "best_missed": [
    "7.0/11 LHR→DPS 482€ avec bagages (séjour ~1078€) : Prix 2.9/3 · Budget 1.7/2 · Destination 0.0/1.5 · Vol 1.0/1.5 · Durée 1.0/1 · Économie globale 0.4/1",
    "6.7/11 ORY→ALA 349€ avec bagages (séjour ~668€) : Prix 1.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-   "6.7/11 MAD→ALA 341€ avec bagages (séjour ~598€) : Prix 2.1/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.2/1"
+   "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
   ]
  }
 }

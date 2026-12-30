@@ -31,8 +31,8 @@
    "transfers": 0,
    "airline": "?",
    "airline_code": "",
-   "depart": "2027-02-12",
-   "return": "2027-02-28",
+   "depart": "2027-02-13",
+   "return": "2027-03-01",
    "stay_days": 16,
    "dates_unconfirmed": true,
    "source": "rss:www.fly4free.com",
@@ -77,8 +77,8 @@
    "hours": 16.2,
    "flight_number": "",
    "links": {
-    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20LHR%20to%20DPS%20on%202027-02-12%20through%202027-02-28",
-    "skyscanner": "https://www.skyscanner.fr/transport/vols/lhr/dps/270212/270228/?adultsv2=1&cabinclass=economy&preferdirects=false&currency=EUR",
+    "verify": "https://www.google.com/travel/flights?hl=fr&curr=EUR&q=Flights%20from%20LHR%20to%20DPS%20on%202027-02-13%20through%202027-03-01",
+    "skyscanner": "https://www.skyscanner.fr/transport/vols/lhr/dps/270213/270301/?adultsv2=1&cabinclass=economy&preferdirects=false&currency=EUR",
     "airline": "",
     "offer": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/"
    },
@@ -112,7 +112,7 @@
    "bonus": 0.0,
    "discount": 0.582,
    "bench": 1152,
-   "found_at": "2026-12-29T22:46:27.331951+00:00"
+   "found_at": "2026-12-30T03:07:33.982697+00:00"
   }
  ],
  "instant_log": [],

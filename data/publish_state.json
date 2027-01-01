@@ -1,6 +1,5 @@
 {
  "slots_done": {
-  "2026-12-20@19:00": "2026-12-20T20:54:14.456860+00:00",
   "2026-12-21@12:00": "2026-12-21T12:06:18.890566+00:00",
   "2026-12-23@19:00": "2026-12-23T20:50:45.492722+00:00",
   "2026-12-24@19:00": "2026-12-24T20:21:30.062918+00:00",
@@ -11,24 +10,25 @@
   "2026-12-29@19:00": "2026-12-29T22:28:28.382310+00:00",
   "2026-12-30@19:00": "2026-12-30T18:00:06.566899+00:00",
   "2026-12-31@12:00": "2026-12-31T11:43:08.618111+00:00",
-  "2026-12-31@19:00": "2026-12-31T19:01:13.651666+00:00"
+  "2026-12-31@19:00": "2026-12-31T19:01:13.651666+00:00",
+  "2027-01-01@12:00": "2027-01-01T15:56:34.071219+00:00"
  },
  "reserve": [],
  "published": [],
  "good": [],
  "instant_log": [],
  "last_slot": {
-  "id": "2026-12-31@19:00",
-  "label": "Publication de 19h",
-  "at": "2026-12-31T19:01:13.651666+00:00",
+  "id": "2027-01-01@12:00",
+  "label": "Publication de 12h",
+  "at": "2027-01-01T15:56:34.071219+00:00",
   "standard": 0,
   "business": 0,
-  "bons_plans": 1,
+  "bons_plans": 0,
   "waiting_after": 0,
   "best_missed": [
    "6.7/11 ORY→ALA 349€ avec bagages (séjour ~668€) : Prix 1.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-   "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-   "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+   "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
+   "6.1/11 AMS→DPS 558€ avec bagages (séjour ~969€) : Prix 2.3/3 · Budget 1.7/2 · Destination 0.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1"
   ]
  }
 }

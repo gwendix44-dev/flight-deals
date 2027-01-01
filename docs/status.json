@@ -1,61 +1,61 @@
 {
  "ok": true,
- "updated": "2027-01-01T07:22:25.668370+00:00",
- "last_scan": "2027-01-01T07:22:25.668370+00:00",
- "offers": 3042,
+ "updated": "2027-01-01T15:56:34.071219+00:00",
+ "last_scan": "2027-01-01T15:56:34.071219+00:00",
+ "offers": 3056,
  "candidates": 0,
  "verified": 0,
  "waiting": 0,
  "instant": 0,
  "errors": [],
- "next_slot": "aujourd'hui 12:00",
+ "next_slot": "aujourd'hui 19:00",
  "last_slot": {
-  "id": "2026-12-31@19:00",
-  "label": "Publication de 19h",
-  "at": "2026-12-31T19:01:13.651666+00:00",
+  "id": "2027-01-01@12:00",
+  "label": "Publication de 12h",
+  "at": "2027-01-01T15:56:34.071219+00:00",
   "standard": 0,
   "business": 0,
-  "bons_plans": 1,
+  "bons_plans": 0,
   "waiting_after": 0,
   "best_missed": [
    "6.7/11 ORY→ALA 349€ avec bagages (séjour ~668€) : Prix 1.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-   "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-   "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+   "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
+   "6.1/11 AMS→DPS 558€ avec bagages (séjour ~969€) : Prix 2.3/3 · Budget 1.7/2 · Destination 0.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1"
   ]
  },
  "best_missed": [
   "6.7/11 ORY→ALA 349€ avec bagages (séjour ~668€) : Prix 1.6/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1",
-  "6.7/11 FRA→ALA 294€ avec bagages (séjour ~598€) : Prix 2.0/3 · Budget 1.6/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
-  "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1"
+  "6.4/11 DUB→ALA 339€ avec bagages (séjour ~598€) : Prix 1.9/3 · Budget 1.5/2 · Destination 1.5/1.5 · Vol 0.4/1.5 · Durée 1.0/1 · Économie globale 0.1/1",
+  "6.1/11 AMS→DPS 558€ avec bagages (séjour ~969€) : Prix 2.3/3 · Budget 1.7/2 · Destination 0.0/1.5 · Vol 0.7/1.5 · Durée 1.0/1 · Économie globale 0.3/1"
  ],
  "rejections": [
   [
    "séjour trop court pour la distance",
-   901
+   914
   ],
   [
    "budget total dépassé",
-   873
+   879
   ],
   [
    "séjour au-delà de 3 semaines",
-   298
+   295
   ],
   [
    "trop d'escales",
-   228
+   225
   ],
   [
    "pays exclu (Europe / Afrique du Nord / refus)",
-   207
+   206
   ],
   [
    "départ au-delà de 6 mois",
-   151
+   156
   ],
   [
    "départ dans moins de 10 jours",
-   110
+   104
   ],
   [
    "destination refusée",
